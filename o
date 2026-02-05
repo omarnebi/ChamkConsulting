@@ -1,0 +1,16 @@
+__pycache__/
+*.log
+*.sqlite
+*.zip
+*.tar.gz
+*.egg-info/
+.odoo/
+.local/
+*.db
+*.bak
+*.pid
+*.sock
+*.cache
+*.log
+venv/
+

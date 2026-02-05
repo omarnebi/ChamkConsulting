@@ -1,0 +1,353 @@
+2026-02-05 17:17:57,581 87084 INFO ? odoo: Odoo version 15.0 
+2026-02-05 17:17:57,581 87084 INFO ? odoo: Using configuration file at /home/omar/odoo15/odoo.conf 
+2026-02-05 17:17:57,581 87084 INFO ? odoo: addons paths: ['/home/omar/odoo15/odoo/addons', '/home/omar/.local/share/Odoo/addons/15.0', '/home/omar/odoo15/addons'] 
+2026-02-05 17:17:57,582 87084 INFO ? odoo: database: odoov15@default:default 
+2026-02-05 17:17:57,852 87084 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2026-02-05 17:17:58,234 87084 INFO ? odoo.service.server: HTTP service (werkzeug) running on omar-X542UN:8069 
+2026-02-05 17:17:58,235 87084 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:17:58,238 87084 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:19:35,028 87084 INFO ? odoo.service.server: Initiating shutdown 
+2026-02-05 17:19:35,029 87084 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-02-05 17:19:35,353 87084 INFO ? odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 0 connections  
+2026-02-05 17:22:14,855 87627 INFO ? odoo: Odoo version 15.0 
+2026-02-05 17:22:14,855 87627 INFO ? odoo: Using configuration file at /home/omar/odoo15/odoo.conf 
+2026-02-05 17:22:14,855 87627 INFO ? odoo: addons paths: ['/home/omar/odoo15/odoo/addons', '/home/omar/.local/share/Odoo/addons/15.0', '/home/omar/odoo15/addons'] 
+2026-02-05 17:22:14,855 87627 INFO ? odoo: database: odoo15@default:default 
+2026-02-05 17:22:14,994 87627 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2026-02-05 17:22:15,191 87627 INFO ? odoo.service.server: HTTP service (werkzeug) running on omar-X542UN:8069 
+2026-02-05 17:22:15,193 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:22:15,196 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:23,933 87627 INFO ? odoo.http: HTTP Configuring static files 
+2026-02-05 17:24:23,943 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:23,943 87627 INFO ? odoo.http: Generating nondb routing 
+2026-02-05 17:24:23,995 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:23] "[32mGET / HTTP/1.1[0m" 303 - 0 0.000 0.056
+2026-02-05 17:24:24,032 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:24,036 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:24,037 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:24] "[32mGET /web HTTP/1.1[0m" 303 - 0 0.000 0.009
+2026-02-05 17:24:24,050 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:24,952 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:24,987 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:24] "GET /web/database/selector HTTP/1.1" 200 - 0 0.000 0.941
+2026-02-05 17:24:26,057 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:26,058 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "[33mGET /web/service-worker.js HTTP/1.1[0m" 404 - 0 0.000 0.006
+2026-02-05 17:24:26,070 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/css/bootstrap.css HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,071 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/jquery/jquery.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,071 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/fontawesome/css/font-awesome.css HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,072 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/index.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,073 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/util.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,074 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/popper/popper.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,082 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/button.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,084 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/alert.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,087 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/carousel.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,094 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/collapse.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,096 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/dropdown.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,104 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/modal.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,108 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/tooltip.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,111 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/popover.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,120 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/tab.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,121 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/bootstrap/js/scrollspy.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,125 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/src/public/database_manager.js HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,128 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/img/logo2.png HTTP/1.1" 200 - - - -
+2026-02-05 17:24:26,573 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:26] "GET /web/static/lib/fontawesome/fonts/fontawesome-webfont.woff2?v=4.7.0 HTTP/1.1" 200 - - - -
+2026-02-05 17:24:27,037 87627 INFO ? odoo.sql_db: Connection to the database failed 
+2026-02-05 17:24:27,039 87627 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:24:27] "[33mGET /web/service-worker.js HTTP/1.1[0m" 404 - 0 0.000 0.009
+2026-02-05 17:33:53,300 87627 INFO ? odoo.service.server: Initiating shutdown 
+2026-02-05 17:33:53,300 87627 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-02-05 17:33:53,561 87627 INFO ? odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 0 connections  
+2026-02-05 17:35:15,744 88841 INFO ? odoo: Odoo version 15.0 
+2026-02-05 17:35:15,744 88841 INFO ? odoo: Using configuration file at /home/omar/odoo15/odoo.conf 
+2026-02-05 17:35:15,744 88841 INFO ? odoo: addons paths: ['/home/omar/odoo15/odoo/addons', '/home/omar/.local/share/Odoo/addons/15.0', '/home/omar/odoo15/addons'] 
+2026-02-05 17:35:15,744 88841 INFO ? odoo: database: omar@default:default 
+2026-02-05 17:35:15,845 88841 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2026-02-05 17:35:15,987 88841 INFO ? odoo.service.server: HTTP service (werkzeug) running on omar-X542UN:8069 
+2026-02-05 17:35:57,665 88841 INFO ? odoo.service.server: Initiating shutdown 
+2026-02-05 17:35:57,665 88841 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-02-05 17:35:58,047 88841 INFO ? odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 2 connections  
+2026-02-05 17:39:31,495 89468 INFO ? odoo: Odoo version 15.0 
+2026-02-05 17:39:31,496 89468 INFO ? odoo: Using configuration file at /home/omar/odoo15/odoo.conf 
+2026-02-05 17:39:31,496 89468 INFO ? odoo: addons paths: ['/home/omar/odoo15/odoo/addons', '/home/omar/.local/share/Odoo/addons/15.0', '/home/omar/odoo15/addons'] 
+2026-02-05 17:39:31,496 89468 INFO ? odoo: database: omar@default:default 
+2026-02-05 17:39:31,594 89468 INFO ? odoo.addons.base.models.ir_actions_report: Will use the Wkhtmltopdf binary at /usr/local/bin/wkhtmltopdf 
+2026-02-05 17:39:31,735 89468 INFO ? odoo.service.server: HTTP service (werkzeug) running on omar-X542UN:8069 
+2026-02-05 17:41:32,428 89468 INFO ? odoo.http: HTTP Configuring static files 
+2026-02-05 17:41:32,454 89468 INFO ? odoo.http: Generating nondb routing 
+2026-02-05 17:41:33,107 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:41:33] "GET /web/database/selector HTTP/1.1" 200 - 2 0.021 0.655
+2026-02-05 17:41:34,149 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:41:34] "[33mGET /web/service-worker.js HTTP/1.1[0m" 404 - 1 0.002 0.010
+2026-02-05 17:52:28,349 89468 INFO None odoo.service.db: Create database `LCI`. 
+2026-02-05 17:52:29,370 89468 INFO LCI odoo.modules.loading: loading 1 modules... 
+2026-02-05 17:52:29,371 89468 INFO LCI odoo.modules.loading: Loading module base (1/1) 
+2026-02-05 17:52:29,399 89468 INFO LCI odoo.modules.registry: module base: creating or updating database tables 
+2026-02-05 17:52:30,586 89468 INFO LCI odoo.models: Storing computed values of ir.module.module.menus_by_module 
+2026-02-05 17:52:30,586 89468 INFO LCI odoo.models: Storing computed values of ir.module.module.reports_by_module 
+2026-02-05 17:52:30,586 89468 INFO LCI odoo.models: Storing computed values of ir.module.module.views_by_module 
+2026-02-05 17:52:30,588 89468 INFO LCI odoo.models: Storing computed values of res.partner.display_name 
+2026-02-05 17:52:30,589 89468 INFO LCI odoo.models: Storing computed values of res.partner.partner_share 
+2026-02-05 17:52:30,589 89468 INFO LCI odoo.models: Storing computed values of res.partner.commercial_partner_id 
+2026-02-05 17:52:30,589 89468 INFO LCI odoo.models: Storing computed values of res.partner.commercial_company_name 
+2026-02-05 17:52:30,589 89468 INFO LCI odoo.models: Storing computed values of res.currency.decimal_places 
+2026-02-05 17:52:30,591 89468 INFO LCI odoo.models: Storing computed values of res.company.logo_web 
+2026-02-05 17:52:30,591 89468 INFO LCI odoo.models: Storing computed values of res.company.company_registry 
+2026-02-05 17:52:30,594 89468 INFO LCI odoo.models: Storing computed values of res.users.share 
+2026-02-05 17:52:31,838 89468 INFO LCI odoo.modules.loading: loading base/data/res_bank.xml 
+2026-02-05 17:52:31,842 89468 INFO LCI odoo.modules.loading: loading base/data/res.lang.csv 
+2026-02-05 17:52:31,900 89468 INFO LCI odoo.modules.loading: loading base/data/res_lang_data.xml 
+2026-02-05 17:52:31,923 89468 INFO LCI odoo.modules.loading: loading base/data/res_partner_data.xml 
+2026-02-05 17:52:31,978 89468 INFO LCI odoo.modules.loading: loading base/data/res_currency_data.xml 
+2026-02-05 17:52:32,328 89468 INFO LCI odoo.modules.loading: loading base/data/res_company_data.xml 
+2026-02-05 17:52:32,339 89468 INFO LCI odoo.modules.loading: loading base/data/res_users_data.xml 
+2026-02-05 17:52:33,475 89468 INFO LCI odoo.modules.loading: loading base/data/report_paperformat_data.xml 
+2026-02-05 17:52:33,482 89468 INFO LCI odoo.modules.loading: loading base/data/res_country_data.xml 
+2026-02-05 17:52:33,886 89468 INFO LCI odoo.modules.loading: loading base/data/ir_demo_data.xml 
+2026-02-05 17:52:33,895 89468 INFO LCI odoo.modules.loading: loading base/data/ir_config_parameter_data.xml 
+2026-02-05 17:52:33,901 89468 INFO LCI odoo.modules.loading: loading base/security/base_groups.xml 
+2026-02-05 17:52:34,400 89468 INFO LCI odoo.modules.loading: loading base/security/base_security.xml 
+2026-02-05 17:52:34,597 89468 INFO LCI odoo.modules.loading: loading base/views/base_menus.xml 
+2026-02-05 17:52:34,669 89468 INFO LCI odoo.modules.loading: loading base/views/decimal_precision_views.xml 
+2026-02-05 17:52:34,683 89468 INFO LCI odoo.modules.loading: loading base/views/res_config_views.xml 
+2026-02-05 17:52:34,691 89468 INFO LCI odoo.modules.loading: loading base/data/res.country.state.csv 
+2026-02-05 17:52:35,391 89468 INFO LCI odoo.modules.loading: loading base/views/ir_actions_views.xml 
+2026-02-05 17:52:35,486 89468 INFO LCI odoo.modules.loading: loading base/views/ir_asset_views.xml 
+2026-02-05 17:52:35,503 89468 INFO LCI odoo.modules.loading: loading base/views/ir_config_parameter_views.xml 
+2026-02-05 17:52:35,518 89468 INFO LCI odoo.modules.loading: loading base/views/ir_cron_views.xml 
+2026-02-05 17:52:35,544 89468 INFO LCI odoo.modules.loading: loading base/views/ir_cron_trigger_views.xml 
+2026-02-05 17:52:35,560 89468 INFO LCI odoo.modules.loading: loading base/views/ir_filters_views.xml 
+2026-02-05 17:52:35,577 89468 INFO LCI odoo.modules.loading: loading base/views/ir_mail_server_views.xml 
+2026-02-05 17:52:35,595 89468 INFO LCI odoo.modules.loading: loading base/views/ir_model_views.xml 
+2026-02-05 17:52:35,724 89468 INFO LCI odoo.modules.loading: loading base/views/ir_attachment_views.xml 
+2026-02-05 17:52:35,745 89468 INFO LCI odoo.modules.loading: loading base/views/ir_rule_views.xml 
+2026-02-05 17:52:35,769 89468 INFO LCI odoo.modules.loading: loading base/views/ir_sequence_views.xml 
+2026-02-05 17:52:35,787 89468 INFO LCI odoo.modules.loading: loading base/views/ir_translation_views.xml 
+2026-02-05 17:52:35,814 89468 INFO LCI odoo.modules.loading: loading base/views/ir_ui_menu_views.xml 
+2026-02-05 17:52:35,831 89468 INFO LCI odoo.modules.loading: loading base/views/ir_ui_view_views.xml 
+2026-02-05 17:52:35,873 89468 INFO LCI odoo.modules.loading: loading base/views/ir_default_views.xml 
+2026-02-05 17:52:35,890 89468 INFO LCI odoo.modules.loading: loading base/data/ir_cron_data.xml 
+2026-02-05 17:52:35,895 89468 INFO LCI odoo.modules.loading: loading base/report/ir_model_report.xml 
+2026-02-05 17:52:35,899 89468 INFO LCI odoo.modules.loading: loading base/report/ir_model_templates.xml 
+2026-02-05 17:52:35,905 89468 INFO LCI odoo.modules.loading: loading base/views/ir_logging_views.xml 
+2026-02-05 17:52:35,922 89468 INFO LCI odoo.modules.loading: loading base/views/ir_qweb_widget_templates.xml 
+2026-02-05 17:52:35,929 89468 INFO LCI odoo.modules.loading: loading base/views/ir_module_views.xml 
+2026-02-05 17:52:35,987 89468 INFO LCI odoo.modules.loading: loading base/data/ir_module_category_data.xml 
+2026-02-05 17:52:36,059 89468 INFO LCI odoo.modules.loading: loading base/data/ir_module_module.xml 
+2026-02-05 17:52:36,115 89468 INFO LCI odoo.modules.loading: loading base/report/ir_module_reports.xml 
+2026-02-05 17:52:36,119 89468 INFO LCI odoo.modules.loading: loading base/report/ir_module_report_templates.xml 
+2026-02-05 17:52:36,124 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_module_update_views.xml 
+2026-02-05 17:52:36,134 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_language_install_views.xml 
+2026-02-05 17:52:36,141 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_import_language_views.xml 
+2026-02-05 17:52:36,151 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_module_upgrade_views.xml 
+2026-02-05 17:52:36,167 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_module_uninstall_views.xml 
+2026-02-05 17:52:36,173 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_export_language_views.xml 
+2026-02-05 17:52:36,183 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_update_translations_views.xml 
+2026-02-05 17:52:36,194 89468 INFO LCI odoo.modules.loading: loading base/wizard/base_partner_merge_views.xml 
+2026-02-05 17:52:36,206 89468 INFO LCI odoo.modules.loading: loading base/data/ir_actions_data.xml 
+2026-02-05 17:52:36,210 89468 INFO LCI odoo.modules.loading: loading base/data/ir_demo_failure_data.xml 
+2026-02-05 17:52:36,220 89468 INFO LCI odoo.modules.loading: loading base/views/ir_profile_views.xml 
+2026-02-05 17:52:36,240 89468 INFO LCI odoo.modules.loading: loading base/views/res_company_views.xml 
+2026-02-05 17:52:36,259 89468 INFO LCI odoo.modules.loading: loading base/views/res_lang_views.xml 
+2026-02-05 17:52:36,278 89468 INFO LCI odoo.modules.loading: loading base/views/res_partner_views.xml 
+2026-02-05 17:52:36,374 89468 INFO LCI odoo.modules.loading: loading base/views/res_bank_views.xml 
+2026-02-05 17:52:36,400 89468 INFO LCI odoo.modules.loading: loading base/views/res_country_views.xml 
+2026-02-05 17:52:36,431 89468 INFO LCI odoo.modules.loading: loading base/views/res_currency_views.xml 
+2026-02-05 17:52:36,460 89468 INFO LCI odoo.modules.loading: loading base/views/res_users_views.xml 
+2026-02-05 17:52:36,548 89468 INFO LCI odoo.modules.loading: loading base/views/ir_property_views.xml 
+2026-02-05 17:52:36,566 89468 INFO LCI odoo.modules.loading: loading base/views/res_config_settings_views.xml 
+2026-02-05 17:52:36,573 89468 INFO LCI odoo.modules.loading: loading base/views/report_paperformat_views.xml 
+2026-02-05 17:52:36,633 89468 INFO LCI odoo.modules.loading: loading base/views/onboarding_views.xml 
+2026-02-05 17:52:36,659 89468 INFO LCI odoo.modules.loading: loading base/security/ir.model.access.csv 
+2026-02-05 17:52:36,803 89468 INFO LCI odoo.modules.loading: Module base: loading demo 
+2026-02-05 17:52:36,803 89468 INFO LCI odoo.modules.loading: loading base/data/res_company_demo.xml 
+2026-02-05 17:52:36,812 89468 INFO LCI odoo.modules.loading: loading base/data/res_users_demo.xml 
+2026-02-05 17:52:38,024 89468 INFO LCI odoo.modules.loading: loading base/data/res_partner_bank_demo.xml 
+2026-02-05 17:52:38,030 89468 INFO LCI odoo.modules.loading: loading base/data/res_currency_rate_demo.xml 
+2026-02-05 17:52:38,354 89468 INFO LCI odoo.modules.loading: loading base/data/res_bank_demo.xml 
+2026-02-05 17:52:38,359 89468 INFO LCI odoo.modules.loading: loading base/data/res_partner_demo.xml 
+2026-02-05 17:52:38,551 89468 INFO LCI odoo.modules.loading: loading base/data/res_partner_image_demo.xml 
+2026-02-05 17:52:38,638 89468 INFO LCI odoo.addons.base.models.ir_translation: module base: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:38,638 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/odoo/addons/base/i18n/fr.po 
+2026-02-05 17:52:39,645 89468 INFO LCI odoo.modules.loading: Module base loaded in 10.27s, 11028 queries 
+2026-02-05 17:52:39,645 89468 INFO LCI odoo.modules.loading: 1 modules loaded in 10.27s, 11028 queries (+0 extra) 
+2026-02-05 17:52:39,677 89468 INFO LCI odoo.addons.base.models.ir_translation: module base: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:39,678 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/odoo/addons/base/i18n/fr.po 
+2026-02-05 17:52:40,343 89468 INFO LCI odoo.modules.loading: updating modules list 
+2026-02-05 17:52:40,343 89468 INFO LCI odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via 127.0.0.1 
+2026-02-05 17:52:40,930 89468 INFO LCI odoo.modules.loading: loading 7 modules... 
+2026-02-05 17:52:40,930 89468 INFO LCI odoo.modules.loading: Loading module web (2/7) 
+2026-02-05 17:52:40,967 89468 INFO LCI odoo.modules.registry: module web: creating or updating database tables 
+2026-02-05 17:52:41,383 89468 INFO LCI odoo.modules.loading: loading web/security/ir.model.access.csv 
+2026-02-05 17:52:41,393 89468 INFO LCI odoo.modules.loading: loading web/views/webclient_templates.xml 
+2026-02-05 17:52:41,440 89468 INFO LCI odoo.modules.loading: loading web/views/report_templates.xml 
+2026-02-05 17:52:41,512 89468 INFO LCI odoo.modules.loading: loading web/views/base_document_layout_views.xml 
+2026-02-05 17:52:41,522 89468 INFO LCI odoo.modules.loading: loading web/views/speedscope_template.xml 
+2026-02-05 17:52:41,526 89468 INFO LCI odoo.modules.loading: loading web/views/lazy_assets.xml 
+2026-02-05 17:52:41,532 89468 INFO LCI odoo.modules.loading: loading web/data/report_layout.xml 
+2026-02-05 17:52:41,561 89468 INFO LCI odoo.modules.loading: Module web: loading demo 
+2026-02-05 17:52:41,564 89468 INFO LCI odoo.addons.base.models.ir_translation: module web: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:41,564 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web/i18n/fr.po 
+2026-02-05 17:52:41,674 89468 INFO LCI odoo.modules.loading: Module web loaded in 0.74s, 896 queries 
+2026-02-05 17:52:41,674 89468 INFO LCI odoo.modules.loading: Loading module auth_totp (3/7) 
+2026-02-05 17:52:41,720 89468 INFO LCI odoo.modules.registry: module auth_totp: creating or updating database tables 
+2026-02-05 17:52:41,791 89468 INFO LCI odoo.modules.loading: loading auth_totp/security/security.xml 
+2026-02-05 17:52:41,818 89468 INFO LCI odoo.modules.loading: loading auth_totp/security/ir.model.access.csv 
+2026-02-05 17:52:41,829 89468 INFO LCI odoo.modules.loading: loading auth_totp/data/ir_action_data.xml 
+2026-02-05 17:52:41,835 89468 INFO LCI odoo.modules.loading: loading auth_totp/views/res_users_views.xml 
+2026-02-05 17:52:41,860 89468 INFO LCI odoo.modules.loading: loading auth_totp/views/templates.xml 
+2026-02-05 17:52:41,865 89468 INFO LCI odoo.modules.loading: loading auth_totp/wizard/auth_totp_wizard_views.xml 
+2026-02-05 17:52:41,871 89468 INFO LCI odoo.modules.loading: Module auth_totp: loading demo 
+2026-02-05 17:52:41,875 89468 INFO LCI odoo.addons.base.models.ir_translation: module auth_totp: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:41,875 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/auth_totp/i18n/fr.po 
+2026-02-05 17:52:41,924 89468 INFO LCI odoo.modules.loading: Module auth_totp loaded in 0.25s, 200 queries 
+2026-02-05 17:52:41,924 89468 INFO LCI odoo.modules.loading: Loading module base_import (4/7) 
+2026-02-05 17:52:41,998 89468 INFO LCI odoo.modules.registry: module base_import: creating or updating database tables 
+2026-02-05 17:52:42,707 89468 INFO LCI odoo.modules.loading: loading base_import/security/ir.model.access.csv 
+2026-02-05 17:52:42,737 89468 INFO LCI odoo.modules.loading: Module base_import: loading demo 
+2026-02-05 17:52:42,741 89468 INFO LCI odoo.addons.base.models.ir_translation: module base_import: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:42,741 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/base_import/i18n/fr.po 
+2026-02-05 17:52:42,790 89468 INFO LCI odoo.modules.loading: Module base_import loaded in 0.87s, 931 queries 
+2026-02-05 17:52:42,790 89468 INFO LCI odoo.modules.loading: Loading module web_editor (5/7) 
+2026-02-05 17:52:42,879 89468 INFO LCI odoo.modules.registry: module web_editor: creating or updating database tables 
+2026-02-05 17:52:43,056 89468 INFO LCI odoo.modules.loading: loading web_editor/security/ir.model.access.csv 
+2026-02-05 17:52:43,065 89468 INFO LCI odoo.modules.loading: loading web_editor/data/editor_assets.xml 
+2026-02-05 17:52:43,069 89468 INFO LCI odoo.modules.loading: loading web_editor/views/editor.xml 
+2026-02-05 17:52:43,091 89468 INFO LCI odoo.modules.loading: loading web_editor/views/snippets.xml 
+2026-02-05 17:52:43,117 89468 INFO LCI odoo.modules.loading: Module web_editor: loading demo 
+2026-02-05 17:52:43,121 89468 INFO LCI odoo.addons.base.models.ir_translation: module web_editor: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:43,121 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web_editor/i18n/fr.po 
+2026-02-05 17:52:43,237 89468 INFO LCI odoo.modules.loading: Module web_editor loaded in 0.45s, 254 queries 
+2026-02-05 17:52:43,238 89468 INFO LCI odoo.modules.loading: Loading module web_kanban_gauge (6/7) 
+2026-02-05 17:52:43,293 89468 INFO LCI odoo.modules.loading: Module web_kanban_gauge: loading demo 
+2026-02-05 17:52:43,296 89468 INFO LCI odoo.addons.base.models.ir_translation: module web_kanban_gauge: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:43,296 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web_kanban_gauge/i18n/fr.po 
+2026-02-05 17:52:43,322 89468 INFO LCI odoo.modules.loading: Module web_kanban_gauge loaded in 0.08s, 28 queries 
+2026-02-05 17:52:43,322 89468 INFO LCI odoo.modules.loading: Loading module web_tour (7/7) 
+2026-02-05 17:52:43,359 89468 INFO LCI odoo.modules.registry: module web_tour: creating or updating database tables 
+2026-02-05 17:52:43,396 89468 INFO LCI odoo.modules.loading: loading web_tour/security/ir.model.access.csv 
+2026-02-05 17:52:43,406 89468 INFO LCI odoo.modules.loading: loading web_tour/security/ir.rule.csv 
+2026-02-05 17:52:43,416 89468 INFO LCI odoo.modules.loading: loading web_tour/views/tour_views.xml 
+2026-02-05 17:52:43,432 89468 INFO LCI odoo.modules.loading: Module web_tour: loading demo 
+2026-02-05 17:52:43,436 89468 INFO LCI odoo.addons.base.models.ir_translation: module web_tour: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:43,436 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web_tour/i18n/fr.po 
+2026-02-05 17:52:43,455 89468 INFO LCI odoo.modules.loading: Module web_tour loaded in 0.13s, 126 queries 
+2026-02-05 17:52:43,455 89468 INFO LCI odoo.modules.loading: 7 modules loaded in 2.52s, 2435 queries (+0 extra) 
+2026-02-05 17:52:43,636 89468 INFO LCI odoo.modules.loading: Modules loaded. 
+2026-02-05 17:52:43,640 89468 INFO LCI odoo.modules.registry: Registry loaded in 14.277s 
+2026-02-05 17:52:43,644 89468 INFO LCI odoo.addons.base.models.ir_translation: module base: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:43,644 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/odoo/addons/base/i18n/fr.po 
+2026-02-05 17:52:44,127 89468 INFO LCI odoo.addons.base.models.ir_translation: module web: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:44,127 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web/i18n/fr.po 
+2026-02-05 17:52:44,262 89468 INFO LCI odoo.addons.base.models.ir_translation: module auth_totp: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:44,262 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/auth_totp/i18n/fr.po 
+2026-02-05 17:52:44,275 89468 INFO LCI odoo.addons.base.models.ir_translation: module base_import: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:44,275 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/base_import/i18n/fr.po 
+2026-02-05 17:52:44,301 89468 INFO LCI odoo.addons.base.models.ir_translation: module web_editor: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:44,301 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web_editor/i18n/fr.po 
+2026-02-05 17:52:44,343 89468 INFO LCI odoo.addons.base.models.ir_translation: module web_kanban_gauge: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:44,343 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web_kanban_gauge/i18n/fr.po 
+2026-02-05 17:52:44,347 89468 INFO LCI odoo.addons.base.models.ir_translation: module web_tour: loading translation file (fr) for language fr_FR 
+2026-02-05 17:52:44,347 89468 INFO LCI odoo.tools.translate: loading /home/omar/odoo15/addons/web_tour/i18n/fr.po 
+2026-02-05 17:52:45,435 89468 INFO LCI odoo.addons.base.models.ir_cron: Starting job `Base: Auto-vacuum internal data`. 
+2026-02-05 17:52:45,457 89468 INFO LCI odoo.addons.base.models.ir_attachment: filestore gc 50 checked, 0 removed 
+2026-02-05 17:52:45,489 89468 INFO LCI odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2026-02-05 17:52:45,505 89468 INFO LCI odoo.addons.auth_totp.models.auth_totp: GC'd 0 totp devices entries 
+2026-02-05 17:52:45,514 89468 INFO LCI odoo.addons.base.models.ir_cron: Job `Base: Auto-vacuum internal data` done. 
+2026-02-05 17:52:45,598 89468 INFO LCI odoo.addons.base.models.res_users: Login successful for db:LCI login:omar.nebi17@gmail.com from 127.0.0.1 
+2026-02-05 17:52:45,609 89468 INFO LCI odoo.modules.registry: Registry changed, signaling through the database 
+2026-02-05 17:52:45,611 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:45] "[32mPOST /web/database/create HTTP/1.1[0m" 303 - 17970 8.518 11.310
+2026-02-05 17:52:45,617 89468 INFO LCI odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-02-05 17:52:46,681 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:46] "[33mGET /web/service-worker.js HTTP/1.1[0m" 404 - 2 0.001 0.011
+2026-02-05 17:52:47,906 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:47] "GET /web HTTP/1.1" 200 - 178 0.093 2.197
+2026-02-05 17:52:47,957 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:47] "GET /web/assets/188-d56b531/web.assets_common.min.css HTTP/1.1" 200 - 2 0.003 0.008
+2026-02-05 17:52:47,973 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:47] "GET /web/assets/189-bc9271a/web.assets_backend.min.css HTTP/1.1" 200 - 2 0.003 0.023
+2026-02-05 17:52:47,998 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:47] "GET /web/assets/190-d56b531/web.assets_common.min.js HTTP/1.1" 200 - 2 0.012 0.034
+2026-02-05 17:52:47,999 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:47] "GET /web/assets/191-bc9271a/web.assets_backend.min.js HTTP/1.1" 200 - 2 0.011 0.035
+2026-02-05 17:52:48,000 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /web/assets/192-924ae36/web.assets_backend_prod_only.min.js HTTP/1.1" 200 - 2 0.021 0.020
+2026-02-05 17:52:48,016 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /web/webclient/load_menus/642394f0f3adf79e97c91b7f6b35ed780df2251843a070ec4c401c260a42e15c HTTP/1.1" 200 - 1 0.001 0.005
+2026-02-05 17:52:48,041 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /web/webclient/translations/164d1fc14360cc7cd0a5297c87c5fa431249116a?lang=fr_FR HTTP/1.1" 200 - 7 0.016 0.017
+2026-02-05 17:52:48,062 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /web/webclient/qweb/028f439985f711e043e598482fd310b5f02c5290d0b3b43e9ad820773df582aa?bundle=web.assets_qweb HTTP/1.1" 200 - 2 0.002 0.049
+2026-02-05 17:52:48,397 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 200 - 17 0.013 0.014
+2026-02-05 17:52:48,404 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "POST /web/action/load HTTP/1.1" 200 - 28 0.018 0.016
+2026-02-05 17:52:48,465 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "POST /web/dataset/call_kw/ir.module.module/load_views HTTP/1.1" 200 - 58 0.025 0.028
+2026-02-05 17:52:48,503 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 42 0.012 0.010
+2026-02-05 17:52:48,520 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "POST /web/dataset/search_read HTTP/1.1" 200 - 3 0.004 0.005
+2026-02-05 17:52:48,522 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /web/image/res.company/1/favicon HTTP/1.1" 200 - 11 0.007 0.006
+2026-02-05 17:52:48,673 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /sale_management/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,677 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /account/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,678 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /crm/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,687 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/mrp_workorder.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,690 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /website/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,691 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /stock/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,695 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/account_accountant.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,696 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /purchase/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,700 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /point_of_sale/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,704 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /website_sale/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,704 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /project/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,705 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /mrp/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,707 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/timesheet_grid.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,708 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/web_studio.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,710 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /mass_mailing/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,710 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /hr_expense/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,712 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/industry_fsm.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,713 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /hr_recruitment/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,715 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /hr_holidays/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,717 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /hr/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,722 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/helpdesk.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,723 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/sign.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,723 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /maintenance/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,725 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/sale_subscription.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,726 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/quality_control.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,729 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/planning.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,730 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /website_slides/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,732 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /website_event/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,736 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /contacts/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,737 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /mail/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,737 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /calendar/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,738 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/mrp_plm.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,745 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /website_blog/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,745 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /fleet/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,746 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/hr_appraisal.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,747 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/marketing_automation.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,750 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /im_livechat/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,755 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/appointment.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,758 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /board/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,759 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/web_mobile.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,762 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /repair/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,764 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /survey/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,765 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /hr_attendance/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,766 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /mass_mailing_sms/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,768 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /note/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,768 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/stock_barcode.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,773 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /hr_skills/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,775 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /lunch/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,776 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /website_forum/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,778 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/voip.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,783 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /website_hr_recruitment/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,785 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /base/static/img/icons/sale_ebay.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,786 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /hr_contract/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,787 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_adyen/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,787 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_alipay/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,792 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_authorize/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,795 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_ogone/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,796 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_mollie/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,797 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_paypal/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,797 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_buckaroo/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,803 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_payumoney/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,805 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_payulatam/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,811 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_stripe/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,815 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "GET /payment_sips/static/description/icon.png HTTP/1.1" 200 - - - -
+2026-02-05 17:52:48,945 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:52:48] "[33mGET /web/service-worker.js HTTP/1.1[0m" 404 - 2 0.002 0.006
+2026-02-05 17:53:04,316 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "POST /web/dataset/call_kw/res.users/action_get HTTP/1.1" 200 - 40 0.025 0.022
+2026-02-05 17:53:04,362 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "POST /web/dataset/call_kw/res.users/load_views HTTP/1.1" 200 - 23 0.014 0.018
+2026-02-05 17:53:04,400 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "POST /web/dataset/call_kw/res.users/read HTTP/1.1" 200 - 24 0.010 0.013
+2026-02-05 17:53:04,628 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "GET /web/image?model=res.users&id=2&field=avatar_128&unique=05022026185243 HTTP/1.1" 200 - 6 0.009 0.024
+2026-02-05 17:53:04,640 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "POST /web/dataset/call_kw/ HTTP/1.1" 200 - 22 0.014 0.192
+2026-02-05 17:53:04,649 89468 INFO LCI odoo.http: <function odoo.addons.web_editor.controllers.main.public_render_template> called ignoring args <kwargs={'context': {'lang': 'fr_FR', 'tz': 'Africa/Tunis', 'uid': 2}}> 
+2026-02-05 17:53:04,888 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "POST /web_editor/public_render_template HTTP/1.1" 200 - 18 0.007 0.234
+2026-02-05 17:53:04,906 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "GET /web/assets/193-1e4207a/web_editor.assets_wysiwyg.min.css HTTP/1.1" 200 - 2 0.001 0.011
+2026-02-05 17:53:04,907 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "GET /web/assets/194-1e4207a/web_editor.assets_wysiwyg.min.js HTTP/1.1" 200 - 2 0.001 0.010
+2026-02-05 17:53:04,989 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "POST /web/dataset/call_kw/res.users/has_group HTTP/1.1" 200 - 1 0.000 0.002
+2026-02-05 17:53:04,996 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:04] "GET /web_editor/static/src/xml/editor.xml HTTP/1.1" 200 - - - -
+2026-02-05 17:53:05,060 89468 INFO ? werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:05] "GET /web/static/fonts/google/Roboto/Roboto-Regular.ttf HTTP/1.1" 200 - - - -
+2026-02-05 17:53:05,285 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:05] "[33mGET /web/service-worker.js HTTP/1.1[0m" 404 - 2 0.002 0.006
+2026-02-05 17:53:22,923 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:22] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 37 0.013 0.013
+2026-02-05 17:53:22,941 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:22] "POST /web/dataset/search_read HTTP/1.1" 200 - 3 0.005 0.006
+2026-02-05 17:53:23,921 89468 INFO LCI werkzeug: 127.0.0.1 - - [05/Feb/2026 17:53:23] "[33mGET /web/service-worker.js HTTP/1.1[0m" 404 - 2 0.002 0.006
+2026-02-05 18:03:54,247 89468 INFO ? odoo.service.server: Initiating shutdown 
+2026-02-05 18:03:54,248 89468 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-02-05 18:03:54,283 89468 INFO ? odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 6 connections  
